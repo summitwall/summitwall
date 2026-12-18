@@ -58,7 +58,7 @@ def _biz():
             "closes": "17:00"
         },
         "priceRange": "$$",
-        "sameAs": ["https://www.instagram.com/summitwallsolutins"],
+        "sameAs": ["https://www.instagram.com/summitwallsolutions"],
         "hasOfferCatalog": {
             "@type": "OfferCatalog",
             "name": "Wall Solutions Services",
@@ -169,7 +169,7 @@ def footer(rel=""):
           <p>Proudly serving Edmonton and surrounding Alberta communities with expert residential & commercial wall solutions — on time, on budget, always up to code.</p>
           <div class="foot-social">
             <a href="tel:5873578181" aria-label="Call"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></a>
-            <a href="https://instagram.com/summitwallsolutins" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a>
+            <a href="https://instagram.com/summitwallsolutions" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a>
             <a href="mailto:{EMAIL}" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></a>
           </div>
         </div>

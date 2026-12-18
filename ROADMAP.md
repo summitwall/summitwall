@@ -236,7 +236,7 @@ Recebidas do Rubens (fotos com a marca aplicada em obra real — ótima prova so
      "Texture"). Rubens vai gerar versão corrigida em outra IA. Aguardar a nova.
   2. JOB SITE SIGN (placa) na obra — JÁ ESTÁ CORRETA:
         - Serviços certos (Painting | Site Cleanup, sem Texture)
-        - Instagram certo (@summitwallsolutins)
+        - Instagram certo (@summitwallsolutions)
         - "Serving Edmonton & Surrounding Areas"
         - "WCB Insured · Quality Guaranteed"
         - tagline secundário "Building Quality. Delivering Trust."

@@ -6,7 +6,7 @@ Read this first. Multi-page static site, brand-aligned, deployed on Vercel.
 - Company: Summit Wall Solutions · Owner: Rodrigo Gadelha (Founder & Owner)
 - Edmonton, AB — Canada · Founded 2017
 - Phone: 587-357-8181 · Email: Summitwallsolutions@gmail.com
-- Instagram: @summitwallsolutins  (real handle — "solutins", no second "o")
+- Instagram: @summitwallsolutions  (real handle — "solutins", no second "o")
 - Slogan: "Building Your Dream, One Wall at a Time"
   (Logo art shows "One Wall a Time" — confirm which is official.)
 - Service area: Edmonton, St. Albert, Sherwood Park, Spruce Grove, Leduc, Fort Saskatchewan, Stony Plain
