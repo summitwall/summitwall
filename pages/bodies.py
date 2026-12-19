@@ -59,13 +59,9 @@ def calculator():
       </div></div></section>'''
 
 def testimonials():
-    revs = [
-        ("J","Jason M.","West Edmonton","Rodrigo and his team did an exceptional job on our basement. Framing was precise, drywall seamless, taping flawless — and they left the site cleaner than they found it every day."),
-        ("S","Sarah K.","Sherwood Park","Professional and reliable from start to finish. Showed up on time every day. The finish work on our ceilings and walls is absolutely perfect."),
-        ("C","Carlos B.","St. Albert","Best drywall contractor we've used in Edmonton. Fair pricing, great communication and zero surprises on the invoice. Highly recommend."),
-    ]
-    cards = "".join(f'<div class="tcard reveal"><div class="stars">★★★★★</div><blockquote>"{q}"</blockquote><div class="who"><div class="avatar">{a}</div><div><b>{n}</b><span>{loc}, AB</span></div></div></div>' for a,n,loc,q in revs)
-    return f'''<section class="section alt"><div class="wrap"><div class="reveal"><div class="eyebrow">Client Reviews</div><h2>What Edmonton homeowners say.</h2><p class="intro">Replace these with your real Google reviews before launch.</p></div><div class="tcards">{cards}</div></div></section>'''
+    points = [("WCB insured","You're covered on every job, from framing to final coat."),("1-year workmanship warranty","We stand behind our work long after the crew leaves."),("Serving Edmonton and area since 2017","Edmonton, St. Albert, Sherwood Park, Spruce Grove, Leduc and beyond."),("One crew, framing to paint","One accountable team for the whole wall, not five trades to juggle.")]
+    cards = "".join(f'<div class="svc reveal"><span class="num">&check;</span><h3>{t}</h3><p>{d}</p></div>' for t,d in points)
+    return f'''<section class="section alt"><div class="wrap"><div class="reveal"><div class="eyebrow">Why Summit</div><h2>Why Edmonton homeowners choose Summit</h2><div class="svc-grid">{cards}</div></div></div></section>'''
 
 def cta_strip(phone):
     return f'''<section class="cta-strip"><div class="wrap reveal"><h2>Let's get your project moving.</h2><p>Free, no-obligation estimates. WCB insured. Booked within 48 hours.</p><a href="tel:5873578181" class="phone">{phone}</a></div></section>'''
